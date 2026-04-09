@@ -1,0 +1,140 @@
+{
+  "build": "h50f4ffc_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/osx-arm64",
+  "constrains": [
+    "expat 2.7.5.*"
+  ],
+  "depends": [
+    "__osx >=12.1",
+    "libcxx >=20"
+  ],
+  "extracted_package_dir": "/Users/ankurshrivastava/Applications/anaconda3/pkgs/libexpat-2.7.5-h50f4ffc_0",
+  "files": [
+    "include/expat.h",
+    "include/expat_config.h",
+    "include/expat_external.h",
+    "lib/cmake/expat-2.7.5/expat-config-version.cmake",
+    "lib/cmake/expat-2.7.5/expat-config.cmake",
+    "lib/cmake/expat-2.7.5/expat-release.cmake",
+    "lib/cmake/expat-2.7.5/expat.cmake",
+    "lib/libexpat.1.11.3.dylib",
+    "lib/libexpat.1.dylib",
+    "lib/libexpat.dylib",
+    "lib/pkgconfig/expat.pc",
+    "share/doc/expat/AUTHORS",
+    "share/doc/expat/changelog"
+  ],
+  "fn": "libexpat-2.7.5-h50f4ffc_0.conda",
+  "license": "MIT",
+  "link": {
+    "source": "/Users/ankurshrivastava/Applications/anaconda3/pkgs/libexpat-2.7.5-h50f4ffc_0",
+    "type": 1
+  },
+  "md5": "39948de0b74df7103d32d9eeab59cb3b",
+  "name": "libexpat",
+  "package_tarball_full_path": "/Users/ankurshrivastava/Applications/anaconda3/pkgs/libexpat-2.7.5-h50f4ffc_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "include/expat.h",
+        "path_type": "hardlink",
+        "sha256": "26805a0d1a7a6a5cd8ead9cf7f4da29f63f0547a9ad41e80dba4ed9fe1943140",
+        "sha256_in_prefix": "26805a0d1a7a6a5cd8ead9cf7f4da29f63f0547a9ad41e80dba4ed9fe1943140",
+        "size_in_bytes": 44733
+      },
+      {
+        "_path": "include/expat_config.h",
+        "path_type": "hardlink",
+        "sha256": "f5704f30dfe6a625038aa55e150ff9d167faa321abb7a72df0d19b03326dfe9a",
+        "sha256_in_prefix": "f5704f30dfe6a625038aa55e150ff9d167faa321abb7a72df0d19b03326dfe9a",
+        "size_in_bytes": 3277
+      },
+      {
+        "_path": "include/expat_external.h",
+        "path_type": "hardlink",
+        "sha256": "c234a3cf21f8cf4bdc49bce409908d6d69d835f1c75fd502f4ea6f8399acd0c2",
+        "sha256_in_prefix": "c234a3cf21f8cf4bdc49bce409908d6d69d835f1c75fd502f4ea6f8399acd0c2",
+        "size_in_bytes": 6138
+      },
+      {
+        "_path": "lib/cmake/expat-2.7.5/expat-config-version.cmake",
+        "path_type": "hardlink",
+        "sha256": "2ef9bf10121b3945d1f4d8ebb2635e338f07cb7181ddd38f65fb95a42f30f8da",
+        "sha256_in_prefix": "2ef9bf10121b3945d1f4d8ebb2635e338f07cb7181ddd38f65fb95a42f30f8da",
+        "size_in_bytes": 2762
+      },
+      {
+        "_path": "lib/cmake/expat-2.7.5/expat-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "33708544410c5b5fc7d1a25d1700804719deb4e4cb57358d4d9d2e7328418bcb",
+        "sha256_in_prefix": "33708544410c5b5fc7d1a25d1700804719deb4e4cb57358d4d9d2e7328418bcb",
+        "size_in_bytes": 3637
+      },
+      {
+        "_path": "lib/cmake/expat-2.7.5/expat-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "d14253dff5420b07d34a97b73a237bbc6dc426a8140de24ce3e2df92362c1ffa",
+        "sha256_in_prefix": "d14253dff5420b07d34a97b73a237bbc6dc426a8140de24ce3e2df92362c1ffa",
+        "size_in_bytes": 855
+      },
+      {
+        "_path": "lib/cmake/expat-2.7.5/expat.cmake",
+        "path_type": "hardlink",
+        "sha256": "96af7c619c4ef1c617e3189a86b950f45d26bb9b232c507cf6db99202bfedac7",
+        "sha256_in_prefix": "96af7c619c4ef1c617e3189a86b950f45d26bb9b232c507cf6db99202bfedac7",
+        "size_in_bytes": 4134
+      },
+      {
+        "_path": "lib/libexpat.1.11.3.dylib",
+        "path_type": "hardlink",
+        "sha256": "f4b968d5cef12b79e9c72a29f2e0caa2aeb9dbe2bfb08d3c633ca378a4578a25",
+        "sha256_in_prefix": "f4b968d5cef12b79e9c72a29f2e0caa2aeb9dbe2bfb08d3c633ca378a4578a25",
+        "size_in_bytes": 199648
+      },
+      {
+        "_path": "lib/libexpat.1.dylib",
+        "path_type": "softlink",
+        "sha256": "f4b968d5cef12b79e9c72a29f2e0caa2aeb9dbe2bfb08d3c633ca378a4578a25",
+        "size_in_bytes": 199648
+      },
+      {
+        "_path": "lib/libexpat.dylib",
+        "path_type": "softlink",
+        "sha256": "f4b968d5cef12b79e9c72a29f2e0caa2aeb9dbe2bfb08d3c633ca378a4578a25",
+        "size_in_bytes": 199648
+      },
+      {
+        "_path": "lib/pkgconfig/expat.pc",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/Users/ec2-user/croot/expat-split_1774555794901/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_",
+        "sha256": "86a9401d80d44c3b81e30d189bf343630a910f71aea9ce97195b0e40fd84f13e",
+        "sha256_in_prefix": "a0b2cf64177cfc8fa23934a466be8e610927b699c49ca3b4e536a102913d170d",
+        "size_in_bytes": 528
+      },
+      {
+        "_path": "share/doc/expat/AUTHORS",
+        "path_type": "hardlink",
+        "sha256": "59f14371c6b75912cfebb46e6247ee5146766e803a0365b124e5d3011e7d0877",
+        "sha256_in_prefix": "59f14371c6b75912cfebb46e6247ee5146766e803a0365b124e5d3011e7d0877",
+        "size_in_bytes": 142
+      },
+      {
+        "_path": "share/doc/expat/changelog",
+        "path_type": "hardlink",
+        "sha256": "2ef35667dc49ca97af6a2dea7c4a97af812d98a2f5e43dfe82dcfd9c1d80257d",
+        "sha256_in_prefix": "2ef35667dc49ca97af6a2dea7c4a97af812d98a2f5e43dfe82dcfd9c1d80257d",
+        "size_in_bytes": 97407
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "aa8a1edb1076afd0c3f1881dc4cd57ab58c8d7a3289ac39ca103504d2c956c73",
+  "size": 110894,
+  "subdir": "osx-arm64",
+  "timestamp": 1774555845000,
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/libexpat-2.7.5-h50f4ffc_0.conda",
+  "version": "2.7.5"
+}

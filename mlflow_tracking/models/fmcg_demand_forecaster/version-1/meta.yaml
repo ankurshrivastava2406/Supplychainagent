@@ -1,0 +1,16 @@
+creation_timestamp: 1775749794024
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1775749794024
+model_id: m-a52456d8d6ef46a487806725b96fb81d
+name: fmcg_demand_forecaster
+run_id: 664ed7085fb8419baa817a43a8fcc623
+run_link: null
+source: models:/m-a52456d8d6ef46a487806725b96fb81d
+status: READY
+status_message: null
+storage_location: /Users/ankurshrivastava/supplychainagent/mlflow_tracking/437474276363577326/models/m-a52456d8d6ef46a487806725b96fb81d/artifacts
+user_id: null
+version: 1
+workspace: default

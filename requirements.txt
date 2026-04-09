@@ -1,0 +1,15 @@
+pandas
+numpy 
+scikit-learn
+matplotlib
+seaborn
+jupyterlab
+Ipykernel
+python_dotenv
+requests
+fastapi
+uvicorn
+Ipykernel
+pyarrow
+mlflow
+lightgbm

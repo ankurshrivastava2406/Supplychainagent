@@ -1,0 +1,308 @@
+{
+  "build": "py310hca03da5_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/osx-arm64",
+  "constrains": [],
+  "depends": [
+    "packaging >=24.0",
+    "python >=3.10,<3.11.0a0"
+  ],
+  "extracted_package_dir": "/Users/ankurshrivastava/Applications/anaconda3/pkgs/wheel-0.46.3-py310hca03da5_0",
+  "files": [
+    "bin/wheel",
+    "lib/python3.10/site-packages/wheel-0.46.3.dist-info/METADATA",
+    "lib/python3.10/site-packages/wheel-0.46.3.dist-info/RECORD",
+    "lib/python3.10/site-packages/wheel-0.46.3.dist-info/WHEEL",
+    "lib/python3.10/site-packages/wheel-0.46.3.dist-info/entry_points.txt",
+    "lib/python3.10/site-packages/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+    "lib/python3.10/site-packages/wheel/__init__.py",
+    "lib/python3.10/site-packages/wheel/__main__.py",
+    "lib/python3.10/site-packages/wheel/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/__pycache__/__main__.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/__pycache__/_bdist_wheel.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/__pycache__/_metadata.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/__pycache__/_setuptools_logging.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/__pycache__/bdist_wheel.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/__pycache__/macosx_libfile.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/__pycache__/metadata.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/__pycache__/wheelfile.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/_bdist_wheel.py",
+    "lib/python3.10/site-packages/wheel/_commands/__init__.py",
+    "lib/python3.10/site-packages/wheel/_commands/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/_commands/__pycache__/convert.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/_commands/__pycache__/pack.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/_commands/__pycache__/tags.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/_commands/__pycache__/unpack.cpython-310.pyc",
+    "lib/python3.10/site-packages/wheel/_commands/convert.py",
+    "lib/python3.10/site-packages/wheel/_commands/pack.py",
+    "lib/python3.10/site-packages/wheel/_commands/tags.py",
+    "lib/python3.10/site-packages/wheel/_commands/unpack.py",
+    "lib/python3.10/site-packages/wheel/_metadata.py",
+    "lib/python3.10/site-packages/wheel/_setuptools_logging.py",
+    "lib/python3.10/site-packages/wheel/bdist_wheel.py",
+    "lib/python3.10/site-packages/wheel/macosx_libfile.py",
+    "lib/python3.10/site-packages/wheel/metadata.py",
+    "lib/python3.10/site-packages/wheel/wheelfile.py"
+  ],
+  "fn": "wheel-0.46.3-py310hca03da5_0.conda",
+  "license": "MIT",
+  "link": {
+    "source": "/Users/ankurshrivastava/Applications/anaconda3/pkgs/wheel-0.46.3-py310hca03da5_0",
+    "type": 1
+  },
+  "md5": "5b41d34591c380afbd74c3a0a4c72e3c",
+  "name": "wheel",
+  "package_tarball_full_path": "/Users/ankurshrivastava/Applications/anaconda3/pkgs/wheel-0.46.3-py310hca03da5_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "bin/wheel",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/Users/ec2-user/croot/wheel_1769450247526/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "sha256": "d641aa49aa3dc3558d532e5138c6cb71f870a80da06181ce34d5185eac922709",
+        "sha256_in_prefix": "e324aa3f7d8701798ec5d48f6e9e5426923ff46d75f461395ace5e5d4f79d521",
+        "size_in_bytes": 468
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel-0.46.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "22910aa97ca89cbcc20a019e27fe31360b7929a4bd66ca0d310f99a44f6ccd35",
+        "sha256_in_prefix": "22910aa97ca89cbcc20a019e27fe31360b7929a4bd66ca0d310f99a44f6ccd35",
+        "size_in_bytes": 2410
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel-0.46.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "11f61ce53fdb0501ade36c6f8f3bdf452451af0e1ff807724cca824479775659",
+        "sha256_in_prefix": "11f61ce53fdb0501ade36c6f8f3bdf452451af0e1ff807724cca824479775659",
+        "size_in_bytes": 1571
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel-0.46.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+        "sha256_in_prefix": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+        "size_in_bytes": 82
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel-0.46.3.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "24976d480193bcc2db2244d565400cbc628edfd16d59f09517c9a9fcd1fa7b88",
+        "sha256_in_prefix": "24976d480193bcc2db2244d565400cbc628edfd16d59f09517c9a9fcd1fa7b88",
+        "size_in_bytes": 110
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+        "sha256_in_prefix": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+        "size_in_bytes": 1107
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "53078abe17b84b23fbcc5c83a18a3c04ebb04c0eaadfefd6a4c998d8d34ee787",
+        "sha256_in_prefix": "53078abe17b84b23fbcc5c83a18a3c04ebb04c0eaadfefd6a4c998d8d34ee787",
+        "size_in_bytes": 59
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "ffcdf097db72194d9c1e2a9fb9da6e6c61dd44be6ea273d79f37b39f39e4c73b",
+        "sha256_in_prefix": "ffcdf097db72194d9c1e2a9fb9da6e6c61dd44be6ea273d79f37b39f39e4c73b",
+        "size_in_bytes": 512
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "09ae2be5ca9c6adbf3037f8f47e45ef68c27f8ab3ecbef27d8d5992a74dc2b2c",
+        "sha256_in_prefix": "09ae2be5ca9c6adbf3037f8f47e45ef68c27f8ab3ecbef27d8d5992a74dc2b2c",
+        "size_in_bytes": 212
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__pycache__/__main__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "43b6fb88ea1a6ff2b7cda2a1bf8960c9b4d406c4f67d6b8fa9e8a4bb6354a681",
+        "sha256_in_prefix": "43b6fb88ea1a6ff2b7cda2a1bf8960c9b4d406c4f67d6b8fa9e8a4bb6354a681",
+        "size_in_bytes": 684
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__pycache__/_bdist_wheel.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "41afd41797e03445a6b1548d5f8a88221f6775b07562d96d4faff326e27670cc",
+        "sha256_in_prefix": "41afd41797e03445a6b1548d5f8a88221f6775b07562d96d4faff326e27670cc",
+        "size_in_bytes": 15238
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__pycache__/_metadata.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "5807581169ca45a90725bc0d21fd478989e4597577b5f631a2dd54665995ac09",
+        "sha256_in_prefix": "5807581169ca45a90725bc0d21fd478989e4597577b5f631a2dd54665995ac09",
+        "size_in_bytes": 6185
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__pycache__/_setuptools_logging.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "a18734e30ba3ef030df8421ee9e106bb9fad92107574092eb97342cdd12ac644",
+        "sha256_in_prefix": "a18734e30ba3ef030df8421ee9e106bb9fad92107574092eb97342cdd12ac644",
+        "size_in_bytes": 998
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__pycache__/bdist_wheel.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "b60cba794a22b3b9a438db4fb9aed00c605cc0c90cf9e97d57588bd49b7bce26",
+        "sha256_in_prefix": "b60cba794a22b3b9a438db4fb9aed00c605cc0c90cf9e97d57588bd49b7bce26",
+        "size_in_bytes": 667
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__pycache__/macosx_libfile.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "d3631c16f146b2524eae88856df6bebc30ea477adac4993ce847f66d1d22b3b3",
+        "sha256_in_prefix": "d3631c16f146b2524eae88856df6bebc30ea477adac4993ce847f66d1d22b3b3",
+        "size_in_bytes": 10568
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__pycache__/metadata.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "1e7d829df5fd3697b5aa78aabd05bf4f741a655cd1d773e3fbea680914948593",
+        "sha256_in_prefix": "1e7d829df5fd3697b5aa78aabd05bf4f741a655cd1d773e3fbea680914948593",
+        "size_in_bytes": 766
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/__pycache__/wheelfile.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "d01031f6e30d40262c13417c425a7d52dd766637dabada8b60475d68edfe72f8",
+        "sha256_in_prefix": "d01031f6e30d40262c13417c425a7d52dd766637dabada8b60475d68edfe72f8",
+        "size_in_bytes": 6860
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_bdist_wheel.py",
+        "path_type": "hardlink",
+        "sha256": "6e998d6bbfecf826059158177fd10d0184e2274d57061456e29c47d53f1762c2",
+        "sha256_in_prefix": "6e998d6bbfecf826059158177fd10d0184e2274d57061456e29c47d53f1762c2",
+        "size_in_bytes": 21729
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_commands/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "7c2440419343ca3d892ebb9f7603ec0656914bfb7f8ff68150ca578f4f4a6781",
+        "sha256_in_prefix": "7c2440419343ca3d892ebb9f7603ec0656914bfb7f8ff68150ca578f4f4a6781",
+        "size_in_bytes": 4432
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_commands/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "6857cd5e19024c0d261914d225cc3dcbf3c1c12b3b249ac6efd82f30f70a1916",
+        "sha256_in_prefix": "6857cd5e19024c0d261914d225cc3dcbf3c1c12b3b249ac6efd82f30f70a1916",
+        "size_in_bytes": 4495
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_commands/__pycache__/convert.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "b09fbe7080def6b48e17ae8cacacb5e9ce5bc8bafe740f45c0f5c1622a9d0141",
+        "sha256_in_prefix": "b09fbe7080def6b48e17ae8cacacb5e9ce5bc8bafe740f45c0f5c1622a9d0141",
+        "size_in_bytes": 9637
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_commands/__pycache__/pack.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "1be696b56318d1f50cb1e7e151d47a31625328928fdec8a1573985db3a1b1027",
+        "sha256_in_prefix": "1be696b56318d1f50cb1e7e151d47a31625328928fdec8a1573985db3a1b1027",
+        "size_in_bytes": 3062
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_commands/__pycache__/tags.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "340cc4f7d3aac433f635ea529c4f52b756f278fabf9fbc8f3b0a5dbe0136fd34",
+        "sha256_in_prefix": "340cc4f7d3aac433f635ea529c4f52b756f278fabf9fbc8f3b0a5dbe0136fd34",
+        "size_in_bytes": 3839
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_commands/__pycache__/unpack.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "764da5974295ae1265086695a0e6c3c4d802ec9f468b472fa87eca7194761dfe",
+        "sha256_in_prefix": "764da5974295ae1265086695a0e6c3c4d802ec9f468b472fa87eca7194761dfe",
+        "size_in_bytes": 1077
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_commands/convert.py",
+        "path_type": "hardlink",
+        "sha256": "d30489314d26fba2d8d7a3a6f169a6968cbe84958565e3a623c853fb667b426b",
+        "sha256_in_prefix": "d30489314d26fba2d8d7a3a6f169a6968cbe84958565e3a623c853fb667b426b",
+        "size_in_bytes": 12743
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_commands/pack.py",
+        "path_type": "hardlink",
+        "sha256": "a378b08df44797b37dba5f8cda41db7b02c9667a812c059fd2dcd40b0a224ccc",
+        "sha256_in_prefix": "a378b08df44797b37dba5f8cda41db7b02c9667a812c059fd2dcd40b0a224ccc",
+        "size_in_bytes": 3078
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_commands/tags.py",
+        "path_type": "hardlink",
+        "sha256": "46fdb24956fcfaa5f7a2c2a9dee260c5c20c5e48ede375d40f4fb3bc2e8abe76",
+        "sha256_in_prefix": "46fdb24956fcfaa5f7a2c2a9dee260c5c20c5e48ede375d40f4fb3bc2e8abe76",
+        "size_in_bytes": 4775
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_commands/unpack.py",
+        "path_type": "hardlink",
+        "sha256": "0230d24b6dd763209215f89f9ccbad8a7ae93eff832bfdb06cd1e4280505c203",
+        "sha256_in_prefix": "0230d24b6dd763209215f89f9ccbad8a7ae93eff832bfdb06cd1e4280505c203",
+        "size_in_bytes": 1016
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_metadata.py",
+        "path_type": "hardlink",
+        "sha256": "04fe630bdb82d61ca2729ee72f8149d8b622c4d169109215fee3036352816418",
+        "sha256_in_prefix": "04fe630bdb82d61ca2729ee72f8149d8b622c4d169109215fee3036352816418",
+        "size_in_bytes": 6188
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/_setuptools_logging.py",
+        "path_type": "hardlink",
+        "sha256": "fb9282fa59ded2294e5162037ce92a6a951618c15986e2980c86af219881e643",
+        "sha256_in_prefix": "fb9282fa59ded2294e5162037ce92a6a951618c15986e2980c86af219881e643",
+        "size_in_bytes": 781
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/bdist_wheel.py",
+        "path_type": "hardlink",
+        "sha256": "1ebcd8892ccc921e688400219509d8052d69f2a6ebf395fa179f71ab177d9018",
+        "sha256_in_prefix": "1ebcd8892ccc921e688400219509d8052d69f2a6ebf395fa179f71ab177d9018",
+        "size_in_bytes": 1102
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/macosx_libfile.py",
+        "path_type": "hardlink",
+        "sha256": "a4bd309bcf2344c97fe004a01a5360fe6cfaf599afe719bc2529232ddc32bc84",
+        "sha256_in_prefix": "a4bd309bcf2344c97fe004a01a5360fe6cfaf599afe719bc2529232ddc32bc84",
+        "size_in_bytes": 16712
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/metadata.py",
+        "path_type": "hardlink",
+        "sha256": "1a49ce3bb2498993257047bf7e20fb9ea9c34d32ddd2c5fff88822a4ce0bdfee",
+        "sha256_in_prefix": "1a49ce3bb2498993257047bf7e20fb9ea9c34d32ddd2c5fff88822a4ce0bdfee",
+        "size_in_bytes": 757
+      },
+      {
+        "_path": "lib/python3.10/site-packages/wheel/wheelfile.py",
+        "path_type": "hardlink",
+        "sha256": "9bf83fed336c129fa3fb19ef4abe720cb1056f59e1c8e6ee7aaf50e7fd7f9410",
+        "sha256_in_prefix": "9bf83fed336c129fa3fb19ef4abe720cb1056f59e1c8e6ee7aaf50e7fd7f9410",
+        "size_in_bytes": 8720
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "aea289078ab98d19c32e1954a623e09020ee19f5dabcd643879c377557e00ed6",
+  "size": 55160,
+  "subdir": "osx-arm64",
+  "timestamp": 1769450262000,
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/wheel-0.46.3-py310hca03da5_0.conda",
+  "version": "0.46.3"
+}

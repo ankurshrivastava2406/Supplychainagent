@@ -1,0 +1,14 @@
+artifact_uri: /Users/ankurshrivastava/supplychainagent/mlflow_tracking/437474276363577326/f6e59bca06964e3fba8d08b6787f48ba/artifacts
+end_time: 1775749651370
+entry_point_name: ''
+experiment_id: '437474276363577326'
+lifecycle_stage: active
+run_id: f6e59bca06964e3fba8d08b6787f48ba
+run_name: lightgbm_global_model
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1775749646165
+status: 4
+tags: []
+user_id: ankurshrivastava

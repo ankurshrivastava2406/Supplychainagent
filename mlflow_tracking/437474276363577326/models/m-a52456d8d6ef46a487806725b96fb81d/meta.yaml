@@ -1,0 +1,10 @@
+artifact_location: /Users/ankurshrivastava/supplychainagent/mlflow_tracking/437474276363577326/models/m-a52456d8d6ef46a487806725b96fb81d/artifacts
+creation_timestamp: 1775749791675
+experiment_id: '437474276363577326'
+last_updated_timestamp: 1775749794017
+model_id: m-a52456d8d6ef46a487806725b96fb81d
+model_type: null
+name: lightgbm_model
+source_run_id: 664ed7085fb8419baa817a43a8fcc623
+status: 2
+status_message: null

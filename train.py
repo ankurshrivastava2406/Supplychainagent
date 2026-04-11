@@ -1,5 +1,5 @@
 """
-Day 2 runner — trains LightGBM model on offline feature store.
+Day 2 runner — trains LightGBM with full MLflow tracking via SQLite.
 
 Run from project root:
     python train_model.py
@@ -39,7 +39,7 @@ if __name__ == "__main__":
 
     # ── Save for serving ──────────────────────────────────────────────────────
     forecaster.save("models/lgbm_model.txt")
-
+    
     # ── Summary ───────────────────────────────────────────────────────────────
     logger.info("\n=== Training Complete ===")
     logger.info(f"Validation WMAPE : {metrics['validation_wmape']:.4f}")
@@ -47,4 +47,4 @@ if __name__ == "__main__":
     logger.info(f"Validation MAE   : {metrics['validation_mae']:.2f}")
     logger.info(f"Bias             : {metrics['validation_bias']:.2f}")
     logger.info("\nNext: python -m uvicorn src.api:app --reload")
-    logger.info("View experiments: mlflow ui --backend-store-uri mlflow_tracking")
+    logger.info("MLFLOW_DISABLE_AUTHENTICATION=true mlflow ui --backend-store-uri sqlite:///mlflow_tracking/mlflow.db --port 5001 ")

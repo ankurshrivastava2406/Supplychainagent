@@ -57,7 +57,7 @@ FEATURE_COLS = (
 # ── Hyperparameters ───────────────────────────────────────────────────────────
 LGBM_PARAMS = {
     "objective": "tweedie",       # Tweedie handles zero-inflated sales better than MSE
-    "tweedie_variance_power": 1.1,
+    "tweedie_variance_power": 1.5,
     "metric": "rmse",
     "num_leaves": 127,
     "learning_rate": 0.05,
@@ -138,6 +138,7 @@ class LightGBMForecaster:
         Returns dict of validation metrics.
         """
         setup_mlflow()
+        
         train_df, valid_df, test_df = self.prepare_splits(df)
         self.feature_cols = self.get_available_features(df)
 
@@ -178,6 +179,7 @@ class LightGBMForecaster:
             valid_preds = np.clip(self.model.predict(X_valid), 0, None)
             test_preds = np.clip(self.model.predict(X_test), 0, None)
 
+
             # Log metrics
             valid_metrics = log_final_metrics(
                 y_valid.values, valid_preds, split="validation"
@@ -192,8 +194,8 @@ class LightGBMForecaster:
                 "importance": self.model.feature_importances_
             }).sort_values("importance", ascending=False)
 
-            importance_path = "mlflow_tracking/artifacts/feature_importance.csv"
-            Path("mlflow_tracking/artifacts").mkdir(parents=True, exist_ok=True)
+            importance_path = "artifacts/feature_importance.csv"
+            Path("artifacts").mkdir(parents=True, exist_ok=True)
             importance_df.to_csv(importance_path, index=False)
             mlflow.log_artifact(importance_path)
 

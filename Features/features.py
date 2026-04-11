@@ -233,7 +233,7 @@ class OfflineFeatureStore:
         df.to_parquet(
             self.store_path,
             partition_cols=["product_category"],
-            engine="pyarrow",
+            engine="fastparquet",
             compression="snappy",
             index=False
         )
@@ -258,7 +258,7 @@ class OfflineFeatureStore:
         df = pd.read_parquet(
             self.store_path,
             filters=filters if filters else None,
-            engine="pyarrow"
+            engine="fastparquet"
         )
         logger.info(f"Loaded {len(df):,} rows from offline store")
         return df

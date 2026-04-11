@@ -36,35 +36,25 @@ EXPERIMENT_NAME = "fmcg-demand-forecasting"
 
 
 def setup_mlflow() -> str:
-    """
-    Initialise MLflow with local tracking URI.
-    Returns the experiment ID.
+    import os
 
-    For production: swap tracking URI to MLflow server or Azure ML.
-    For portfolio: local tracking is fine and fully functional.
-    """
-    mlflow.set_tracking_uri(MLFLOW_TRACKING_URI)
+    # Unset any environment variable that might override this
+    os.environ.pop("MLFLOW_TRACKING_URI", None)
 
-    # Create or get experiment
+    # Use SQLite — avoids file store deprecation + remote server issues
+    db_path = os.path.abspath("mlflow_tracking/mlflow.db")
+    os.makedirs(os.path.dirname(db_path), exist_ok=True)
+    mlflow.set_tracking_uri(f"sqlite:///{db_path}")
+
     experiment = mlflow.get_experiment_by_name(EXPERIMENT_NAME)
     if experiment is None:
-        experiment_id = mlflow.create_experiment(
-            EXPERIMENT_NAME,
-            tags={
-                "domain": "FMCG",
-                "problem_type": "demand_forecasting",
-                "dataset": "M5_Walmart",
-                "owner": "portfolio_project"
-            }
-        )
-        logger.info(f"Created experiment: {EXPERIMENT_NAME} (id: {experiment_id})")
+        experiment_id = mlflow.create_experiment(EXPERIMENT_NAME)
     else:
         experiment_id = experiment.experiment_id
-        logger.info(f"Using existing experiment: {EXPERIMENT_NAME}")
 
     mlflow.set_experiment(EXPERIMENT_NAME)
+    logger.info(f"MLflow tracking: sqlite:///{db_path}")
     return experiment_id
-
 
 def log_feature_store_run(feature_df: pd.DataFrame,
                             feature_config: dict) -> str:
@@ -101,8 +91,8 @@ def log_feature_store_run(feature_df: pd.DataFrame,
         }
 
         # Save feature list as JSON artifact
-        Path("mlflow_tracking/artifacts").mkdir(parents=True, exist_ok=True)
-        feature_list_path = "mlflow_tracking/artifacts/feature_list.json"
+        Path("artifacts").mkdir(parents=True, exist_ok=True)
+        feature_list_path = "artifacts/feature_list.json"
         with open(feature_list_path, "w") as f:
             json.dump(feature_list, f, indent=2)
         mlflow.log_artifact(feature_list_path)
@@ -186,23 +176,36 @@ def log_final_metrics(y_true: np.ndarray,
                        y_pred: np.ndarray,
                        split: str = "validation") -> dict:
     """
-    Compute and log all evaluation metrics for a given split.
-    Call this at the end of each training run.
+    Compute and log all evaluation metrics.
+    WMAPE computed on non-zero rows only — standard FMCG practice.
     """
-    wmape = compute_wmape(y_true, y_pred)
-    mae = float(np.mean(np.abs(y_true - y_pred)))
-    rmse = float(np.sqrt(np.mean((y_true - y_pred) ** 2)))
-    bias = float(np.mean(y_pred - y_true))  # Positive = over-forecast
+    # Non-zero mask — 62% of M5 rows are zero sales
+    nz_mask = y_true > 0
+
+    wmape_nonzero = compute_wmape(y_true[nz_mask], y_pred[nz_mask])
+    wmape_all     = compute_wmape(y_true, y_pred)
+    mae           = float(np.mean(np.abs(y_true - y_pred)))
+    rmse          = float(np.sqrt(np.mean((y_true - y_pred) ** 2)))
+    bias          = float(np.mean(y_pred - y_true))
+    zero_rate     = float(1 - nz_mask.mean())
 
     metrics = {
-        f"{split}_wmape": wmape,
-        f"{split}_mae": mae,
-        f"{split}_rmse": rmse,
-        f"{split}_bias": bias,
+        f"{split}_wmape":         wmape_nonzero,  # Primary — non-zero rows only
+        f"{split}_wmape_all":     wmape_all,       # Secondary — all rows
+        f"{split}_mae":           mae,
+        f"{split}_rmse":          rmse,
+        f"{split}_bias":          bias,
+        f"{split}_zero_rate":     zero_rate,
     }
 
     mlflow.log_metrics(metrics)
-    logger.info(f"{split.upper()} metrics: WMAPE={wmape:.4f}, MAE={mae:.2f}, Bias={bias:.2f}")
+
+    logger.info(f"{split.upper()} | "
+                f"WMAPE(non-zero): {wmape_nonzero:.4f} | "
+                f"WMAPE(all): {wmape_all:.4f} | "
+                f"MAE: {mae:.2f} | "
+                f"Bias: {bias:+.2f} | "
+                f"Zero rate: {zero_rate:.2%}")
 
     return metrics
 

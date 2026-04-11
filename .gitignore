@@ -1,1 +1,30 @@
+# Data
 Data/
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+supplychainagent/
+
+# Model artifacts
+models/
+
+# MLflow tracking
+mlflow_tracking/
+
+# Jupyter
+.ipynb_checkpoints/
+Notebooks/.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Misc
+*.egg-info/
+.env
+*.log

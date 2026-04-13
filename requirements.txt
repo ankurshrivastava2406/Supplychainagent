@@ -13,3 +13,6 @@ Ipykernel
 pyarrow
 mlflow
 lightgbm
+fastparquet
+redis
+kafka-python

@@ -49,6 +49,10 @@ from src.train_lgbm import LightGBMForecaster
 forecaster = LightGBMForecaster()
 MODEL_PATH = os.getenv("MODEL_PATH", "models/lgbm_model.txt")
 
+
+
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Load model into memory at startup — not on first request."""
@@ -394,6 +398,16 @@ async def stockout_risk(request: StockoutRiskRequest,
         days_of_stock=risk["days_of_stock"],
         recommendation=get_recommendation(risk["risk_level"], risk["days_of_stock"])
     )
+@app.post("/reload-model")
+async def reload_model():
+    """Endpoint to trigger model reload without restarting the server."""
+    try:
+        forecaster.load(MODEL_PATH)
+        logger.info(f"Model reloaded from {MODEL_PATH}")
+        return {"status": "success", "message": "Model reloaded successfully."}
+    except FileNotFoundError:
+        logger.error(f"Model not found at {MODEL_PATH}. Reload failed.")
+        raise HTTPException(status_code=500, detail="Model reload failed: file not found.")    
 
 
 if __name__ == "__main__":

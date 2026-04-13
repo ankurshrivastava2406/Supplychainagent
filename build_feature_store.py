@@ -28,11 +28,11 @@ if __name__ == "__main__":
 
     # Start with 100 SKUs — fast run to verify everything works
     # Change to n_skus=500 or remove get_sample_subset for full dataset
-    #df_sample = get_sample_subset(df_raw, n_skus=100)
-    #logger.info(f"Working with {df_sample['sku_id'].nunique()} SKUs")
+    df_sample = get_sample_subset(df_raw, n_skus=100)
+    logger.info(f"Working with {df_sample['sku_id'].nunique()} SKUs")
 
     store = OfflineFeatureStore()
-    df_features = store.build_features(df_raw)
+    df_features = store.build_features(df_sample)
     store.save_to_store(df_features)
 
     logger.info("=== Done ===")
